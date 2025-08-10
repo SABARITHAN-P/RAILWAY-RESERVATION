@@ -1,0 +1,17 @@
+Username: palanivel
+Password: Sabari@2005
+Email: palanivel@gmail.com
+Friend's Name: kalai
+Amount: 5742.93
+PNR: J997017273
+Train No: 89012
+Train Name: Intercity Express
+Origin: chennai
+Destination: coimbatore
+Date: 2025-08-15
+Time: 16:00
+Class: CC
+Passenger Details:
+Passenger 1 - Name: sabari, Age: 19, Gender: M, Seat: CC010
+TOTAL AMOUNT:626.85
+

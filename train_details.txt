@@ -1,0 +1,9 @@
+12345|Rajdhani Express|New Delhi|Mumbai|2025-08-15|18:30|10|20|30|100|40|50|15
+23456|Shatabdi Express|Chennai|Bangalore|2025-08-15|09:00|12|22|28|110|38|52|20
+34567|Garib Rath|Kolkata|Delhi|2025-08-16|20:45|15|18|25|90|35|48|10
+45678|Humsafar Express|Mumbai|Pune|2025-08-17|07:00|8|15|20|80|30|40|12
+56789|Duronto Express|Ahmedabad|Surat|2025-08-15|23:55|11|19|22|95|37|44|14
+67890|Jan Shatabdi Express|Hyderabad|Secunderabad|2025-08-16|13:20|14|21|27|105|42|49|18
+78901|Sampark Kranti Express|Delhi|Bhopal|2025-08-18|06:10|9|16|23|85|33|45|13
+89012|Intercity Express|Chennai|Coimbatore|2025-08-15|16:00|11|20|26|100|38|50|16
+90123|Tejas Express|Mumbai|Goa|2025-08-19|11:30|10|18|24|90|34|46|11

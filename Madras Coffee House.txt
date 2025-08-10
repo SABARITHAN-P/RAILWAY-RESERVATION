@@ -1,0 +1,10 @@
+Filter Coffee                     - Rs30 
+Masala Dosa                       - Rs80
+Idli Vada Combo                   - Rs60
+Pongal                            - Rs70
+Mini Tiffin (Idli, Vada, Pongal)  - Rs100
+Upma                              - Rs50
+Poori Masala                      - Rs90
+Paratha (Plain/Paneer/Aloo)       - Rs100
+Veg Meals                         - Rs120
+Snacks (Samosa & Bonda)          - Rs40 

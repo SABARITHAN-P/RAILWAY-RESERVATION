@@ -1,0 +1,14 @@
+Filter Coffee                         - Rs30
+Masala Dosa 			         - Rs80
+Veg Biryani 			         - Rs100
+Chicken Curry with Rice 	         - Rs120
+Thali (Roti, Rice, Sabzi, Dal, Salad) - Rs150
+Samosa 				 - Rs20 
+Veg Sandwich 			 - Rs50
+Egg Biryani 			         - Rs110
+Veg Pulao 			         - Rs90
+Cutlet             		         - Rs30 
+Tea (Regular) 			 - Rs10
+Cold Drink (Coke/Pepsi)              - Rs30
+Fruit Salad 			 - Rs40
+Puri Bhaji 			         - Rs60

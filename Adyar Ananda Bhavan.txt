@@ -1,0 +1,15 @@
+Filter Coffee           - Rs35
+Rava Dosa               - Rs90
+Medhu Vada              - Rs50 
+Chole Bhature           - Rs120
+Special Thali           - Rs150
+Mysore Masala Dosa      - Rs100
+Paneer Butter Masala    - Rs130
+Lemon Rice              - Rs70
+Ghee Pongal             - Rs80
+Jalebi                 - Rs60 
+Masala Chai            - Rs40
+Onion Rava Masala Dosa - Rs110
+Veg Biryani            - Rs110
+Badam Milk             - Rs80
+Mixed Vegetable Pakora - Rs60
